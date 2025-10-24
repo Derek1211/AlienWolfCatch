@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Wolf Catch - 測試版本</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        #game-container {
+            border: 2px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        .loading {
+            color: #fff;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .instructions {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: #fff;
+            font-size: 14px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="game-container">
+        <div id="loading" class="loading">載入測試遊戲中...</div>
+        <div class="instructions">
+            <div>方向鍵：移動</div>
+            <div>空白鍵：射擊</div>
+            <div>紅色方塊：敵人</div>
+            <div>綠色方塊：玩家</div>
+            <div>黃色方塊：子彈</div>
+        </div>
+    </div>
+
+    <script type="module" src="src/test.js"></script>
+</body>
+
+</html>

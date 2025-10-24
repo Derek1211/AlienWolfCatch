@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Wolf Catch - 調試版本</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        #game-container {
+            border: 2px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        .loading {
+            color: #fff;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .debug-info {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: #fff;
+            font-size: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="game-container">
+        <div id="loading" class="loading">載入遊戲中...</div>
+        <div id="debug-info" class="debug-info" style="display: none;">
+            <div>FPS: <span id="fps">0</span></div>
+            <div>玩家位置: <span id="player-pos">0, 0</span></div>
+            <div>敵人數量: <span id="enemy-count">0</span></div>
+            <div>子彈數量: <span id="bullet-count">0</span></div>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+
+    <script>
+        // 調試信息
+        window.addEventListener('load', () => {
+            const debugInfo = document.getElementById('debug-info');
+            const loading = document.getElementById('loading');
+
+            setTimeout(() => {
+                loading.style.display = 'none';
+                debugInfo.style.display = 'block';
+            }, 2000);
+        });
+    </script>
+</body>
+
+</html>
